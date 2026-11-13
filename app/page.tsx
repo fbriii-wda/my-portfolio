@@ -56,6 +56,7 @@ const projects: Project[] = [
       "/projects/revio/analiticas-ia.png",
     ],
     highlights: ["nextdotjs", "tailwindcss", "python", "postgresql"],
+    badge: { id: "Sedang Dikembangkan", en: "In progress" },
     align: "left",
     section: "project1",
   },
