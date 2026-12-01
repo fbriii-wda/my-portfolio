@@ -63,8 +63,8 @@ const projects: Project[] = [
   {
     num: "02",
     name: {
-      id: "Aplikasi Monitoring Smart Farming",
-      en: "Smart Farming Monitoring App",
+      id: "Dashboard Admin untuk Aplikasi Deteksi Penyakit pada Daun Padi",
+      en: "Admin Dashboard for Rice Leaf Disease Detection App",
     },
     stack: [
       "Next.js",
@@ -76,12 +76,12 @@ const projects: Project[] = [
       "Arduino",
     ],
     desc: {
-      id: "Aplikasi untuk memonitoring Green House.",
-      en: "App for monitoring greenhouses.",
+      id: "Dashboard admin untuk aplikasi deteksi penyakit pada daun padi.",
+      en: "Admin dashboard for the rice leaf disease detection app.",
     },
     details: {
-      id: "Monitoring lengkap seperti menampilkan suhu dan kelembaban tanah dan juga bisa mengatur sistem irigasi.",
-      en: "Comprehensive monitoring includes displaying soil temperature and humidity, and also allows for the control of irrigation systems.",
+      id: "Monitoring lengkap seperti menampilkan aktivitas pengguna dan hasil deteksi penyakit pada daun padi.",
+      en: "Comprehensive monitoring includes displaying user activities and disease detection results on rice leaves.",
     },
     url: "",
     media: [
